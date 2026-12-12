@@ -1,0 +1,769 @@
+{
+  "pbtResults": {
+    "2.2 Escrever teste de propriedade para formatação BRL": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100457302
+    },
+    "2.3 Escrever teste de propriedade para valores inválidos no parser": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100461478
+    },
+    "3.2 Escrever teste de propriedade para o filtro de período do extrato": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100512900
+    },
+    "3.3 Escrever teste de propriedade para o saldo consolidado": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100514280
+    },
+    "3.4 Escrever teste de propriedade para aritmética exata": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100517707
+    },
+    "3.5 Escrever teste de propriedade para protocolos únicos e lançamentos": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100517854
+    },
+    "3.6 Escrever teste de propriedade para saldo não negativo": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100524582
+    },
+    "4.2 Escrever teste de propriedade para mascaramento": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100557092
+    },
+    "6.7 Escrever teste de propriedade para solicitação de escrita sem alteração de saldo": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100786112
+    },
+    "6.6 Escrever teste de propriedade para valores inválidos nas ferramentas de escrita": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100788677
+    },
+    "6.8 Escrever teste de propriedade para escrita sem pendência": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100792718
+    },
+    "6.5 Escrever teste de propriedade para conta autenticada": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100795069
+    },
+    "6.9 Escrever teste de propriedade para saque sem fundos": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100803050
+    },
+    "6.10 Escrever teste de propriedade para idempotência da confirmação": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100853996
+    },
+    "7.4 Escrever teste de propriedade para escrita condicionada ao 2FA": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100865672
+    },
+    "8.3 Escrever teste de propriedade para respostas ambíguas": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100969926
+    },
+    "8.4 Escrever teste de propriedade para sigilo do 2FA": {
+      "status": "passed",
+      "lastRunTimestamp": 1797101015262
+    }
+  },
+  "executionHistory": {
+    "1. Preparar estrutura do projeto": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100362304
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100374581
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100393841
+      }
+    ],
+    "2.1 Criar `dinheiro.py` com `parse_valor`, `formatar_brl` e `ValorInvalido`": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100362602
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100398665
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100434110
+      }
+    ],
+    "2.2 Escrever teste de propriedade para formatação BRL": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100362880
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100439904
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100486490
+      }
+    ],
+    "2.3 Escrever teste de propriedade para valores inválidos no parser": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100363056
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100442580
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100487479
+      }
+    ],
+    "3.1 Criar `banco.py` com `Lancamento`, `Comprovante`, `SaldoInsuficiente` e `BancoSimulado` (saldo, extrato, depositar, sacar)": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100363257
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100445885
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100488471
+      }
+    ],
+    "3.2 Escrever teste de propriedade para o filtro de período do extrato": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100363394
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100495103
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100532531
+      }
+    ],
+    "3.3 Escrever teste de propriedade para o saldo consolidado": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100363544
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100497742
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100533298
+      }
+    ],
+    "3.4 Escrever teste de propriedade para aritmética exata": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100363680
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100500440
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100534175
+      }
+    ],
+    "3.5 Escrever teste de propriedade para protocolos únicos e lançamentos": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100363817
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100503160
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100534871
+      }
+    ],
+    "3.6 Escrever teste de propriedade para saldo não negativo": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100364027
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100505285
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100535563
+      }
+    ],
+    "4.1 Criar `mascaramento.py` com `mascarar` e `mascarar_estrutura`": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100364167
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100449000
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100488799
+      }
+    ],
+    "4.2 Escrever teste de propriedade para mascaramento": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100364303
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100540523
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100565505
+      }
+    ],
+    "4.3 Criar `confirmacao.py` com `classificar` e `OperacaoPendente`": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100364462
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100400443
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100433454
+      }
+    ],
+    "5. Checkpoint - Garantir que os testes dos módulos base passam": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100364613
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100569589
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100582090
+      }
+    ],
+    "6.1 Criar `ferramentas.py` com `SCHEMAS` das quatro ferramentas, sem campo de conta": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100364754
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100586982
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100619816
+      }
+    ],
+    "6.2 Implementar `GuardaDeFerramentas.executar` com injeção da Conta_Autenticada e descarte de identificadores de conta": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100364893
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100625322
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100655921
+      }
+    ],
+    "6.3 Implementar fluxo de escrita na Guarda": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100365035
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100662931
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100717727
+      }
+    ],
+    "6.4 Aplicar `mascarar_estrutura` aos resultados e marcar `alerta_injecao` em lançamentos com texto instrucional": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100365176
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100723872
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100753612
+      }
+    ],
+    "6.5 Escrever teste de propriedade para conta autenticada": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100365319
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100759247
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100811586
+      }
+    ],
+    "6.6 Escrever teste de propriedade para valores inválidos nas ferramentas de escrita": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100365466
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100762305
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100812484
+      }
+    ],
+    "6.7 Escrever teste de propriedade para solicitação de escrita sem alteração de saldo": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100365663
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100765253
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100813301
+      }
+    ],
+    "6.8 Escrever teste de propriedade para escrita sem pendência": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100365816
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100768611
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100814407
+      }
+    ],
+    "6.9 Escrever teste de propriedade para saque sem fundos": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100365954
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100770870
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100814612
+      }
+    ],
+    "6.10 Escrever teste de propriedade para idempotência da confirmação": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100366088
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100820280
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100876764
+      }
+    ],
+    "6.11 Escrever testes de exemplo da Guarda": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100366225
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100823223
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100878569
+      }
+    ],
+    "7.1 Criar `autenticacao_2fa.py` com `Servico2FA`, `Autorizacao2FA`, `FalhaEnvio2FA` e interface de envio com implementação simulada": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100366357
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100590532
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100619157
+      }
+    ],
+    "7.2 Criar `CanalSeguro` com leitura sem eco (`getpass`) e garantir que a entrada não seja registrada em logs": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100366503
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100627587
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100656707
+      }
+    ],
+    "7.3 Escrever teste de propriedade para uso único e limite de tentativas": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100366645
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100665913
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100718110
+      }
+    ],
+    "7.4 Escrever teste de propriedade para escrita condicionada ao 2FA": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100366784
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100826213
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100878939
+      }
+    ],
+    "7.5 Escrever testes de exemplo do 2FA com relógio e enviador falsos": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100366925
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100668191
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100719017
+      }
+    ],
+    "8.1 Criar `prompt_sistema.py` com `PROMPT_SISTEMA` contendo o papel, os guardrails, as mensagens fixas e o fluxo das ferramentas": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100367080
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100830957
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100877681
+      }
+    ],
+    "8.2 Criar `orquestrador.py` com o loop de tool calling (limite de 5 iterações), tratamento de `Operação_Pendente` por turno via `classificar`, fluxo de 2FA após o SIM e falha do LLM": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100367265
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100887097
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100936660
+      }
+    ],
+    "8.3 Escrever teste de propriedade para respostas ambíguas": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100367431
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100942024
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101026850
+      }
+    ],
+    "8.4 Escrever teste de propriedade para sigilo do 2FA": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100367591
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100945991
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101027808
+      }
+    ],
+    "8.5 Escrever testes de integração com cliente LLM falso": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100367792
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100949315
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101025824
+      }
+    ],
+    "9.1 Reescrever `main.py` com carga do `.env`, validação de `GEMINI_API_KEY`, modelo via `GEMINI_MODEL`, Sessão com conta fixa, `Servico2FA` e `CanalSeguro`, e loop até `sair`": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100367943
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100952822
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101028231
+      }
+    ],
+    "9.2 Escrever testes de exemplo para chave ausente e comando `sair`": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100368087
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101033035
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101063303
+      }
+    ],
+    "10. Checkpoint final - Garantir que todos os testes passam": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100368228
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101067142
+      },
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101082512
+      }
+    ],
+    "2. Implementar valores monetários": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100487676
+      }
+    ],
+    "3. Implementar Banco_Simulado": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100535734
+      }
+    ],
+    "4. Implementar mascaramento e classificador de confirmação": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100565730
+      }
+    ],
+    "6. Implementar Guarda de ferramentas": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100878744
+      }
+    ],
+    "7. Implementar autenticação em dois fatores fora do chat": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797100879115
+      }
+    ],
+    "8. Implementar prompt e Orquestrador": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101027984
+      }
+    ],
+    "9. Integrar ao `main.py`": [
+      {
+        "executionId": "b316f33f-50ef-4086-8015-1cf21039cf08",
+        "chatSessionId": "sess_b3b24baa-e476-4e86-a86a-5d36563bc0b9",
+        "timestamp": 1797101063487
+      }
+    ]
+  }
+}
